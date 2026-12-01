@@ -68,7 +68,7 @@
     <main class="flex-grow w-full">
         
         <!-- Hero Section (Split Layout) -->
-<section class="flex flex-col md:flex-row w-full min-h-screen bg-transparent relative">
+        <section class="flex flex-col md:flex-row w-full min-h-screen bg-transparent relative">
             
             <!-- Text Left -->
             <div class="w-full md:w-1/2 min-h-screen md:min-h-0 flex flex-col justify-center items-start p-10 md:p-16 lg:p-24 bg-transparent relative z-10 pt-[100px] md:pt-[80px]">
@@ -96,7 +96,7 @@
         </section>
         
         <!-- Block 2: Master Storyteller -->
-<section class="relative w-full min-h-screen flex items-center justify-center pb-32 pt-12 bg-transparent overflow-hidden">
+        <section class="relative w-full min-h-screen flex items-center justify-center pb-32 pt-12 bg-transparent overflow-hidden">
 		
 		<div class="absolute inset-0 w-full h-full pointer-events-none video-fade-mask">
 			<video autoplay loop muted playsinline class="w-full h-full object-cover opacity-75 md:opacity-35">
@@ -133,7 +133,7 @@
         </section>
 
         <!-- Block 3: Current Journey & Certificates -->
-<section class="relative flex flex-col md:flex-row w-full min-h-screen bg-transparent pt-10">
+        <section class="relative flex flex-col md:flex-row w-full min-h-screen bg-transparent pt-10">
             
             <!-- Mobile-Only Background Image -->
             <div class="absolute inset-0 w-full h-full about-journey-mask z-0 pointer-events-none md:hidden">
@@ -197,59 +197,38 @@
                     <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-3 mb-3">
                         <h3 class="text-xl md:text-2xl font-bold text-white">Disney Programs Learning</h3>
                         <span class="inline-block text-[11px] sm:text-xs font-semibold text-[#c084fc] bg-[#c084fc]/10 px-3 py-1 rounded-full border border-[#c084fc]/30 w-max backdrop-blur-sm md:backdrop-blur-none">
-                            13 / 14 Certificates Earned
+                            14 / 14 Certificates Earned
                         </span>
                     </div>
                     <p class="text-white md:text-gray-400 text-xs sm:text-sm md:text-base mb-10">
-					    I'm taking full advantage of <a href="https://sites.disney.com/disneyprogramsexperience/learning-certificates/" target="_blank" rel="noopener noreferrer" class="text-[#c084fc] font-semibold hover:underline">Disney's optional learning opportunities</a> during my program, taking classes, attending professional development and networking events to gain hands on experience outside of my regular work and college coursework. So far, I've earned 13 of Disney's 14 certificates and am almost at the final 200-hour Sorcerer's List.
+					    I'm taking full advantage of <a href="https://sites.disney.com/disneyprogramsexperience/learning-certificates/" target="_blank" rel="noopener noreferrer" class="text-[#c084fc] font-semibold hover:underline">Disney's optional learning opportunities</a> during my program, taking classes, attending professional development and networking events to gain hands on experience outside of my regular work and college coursework. I've now earned all 14 of Disney's certificates, including the 200-hour Sorcerer's List.
                     </p>
                     
                     <!-- ==========================================
-                         DESKTOP VIEW: SQUARE FLIP CARDS
+                         DESKTOP VIEW: 6 SQUARE FLIP CARDS (3x2)
                     =========================================== -->
                     <div class="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-y-12 gap-x-6">
                         
-                        <!-- Card 1: Tech Behind the Dreams -->
+                        <!-- Card 1: Sorcerer's List -->
                         <div class="flex flex-col items-center">
                             <div class="flip-card w-40 h-40 sm:w-44 sm:h-44 mb-3 cursor-pointer">
                                 <div class="flip-card-inner shadow-xl rounded-[1.25rem]">
-                                    <div class="flip-card-front bg-[#06b6d4] rounded-[1.25rem] border border-white/10 p-4 flex items-center justify-center transition-colors">
-                                        <img src="extra/tbd.png" loading="lazy" alt="Tech Behind the Dreams" class="w-full h-full object-contain drop-shadow-lg">
+                                    <div class="flip-card-front sorcerer-stars bg-[#eac980] rounded-[1.25rem] border border-white/10 p-4 flex items-center justify-center transition-colors">
+                                        <img src="extra/sorc.png" loading="lazy" alt="Sorcerer's List" class="relative z-10 w-full h-full object-contain">
                                     </div>
-                                    <div class="flip-card-back rounded-[1.25rem] border border-white/20 p-3 flex flex-col justify-center text-center bg-[#06b6d4] overflow-y-auto scrollbar-hide">
-                                        <span class="text-[10px] sm:text-[11px] text-white leading-snug font-medium drop-shadow-md px-1">
-                                            In Spring 2026, I was selected from 400+ applicants for this exclusive event with Walt Disney Imagineering and Disney Live Entertainment. Going behind the curtain to connect with show design and production professionals!
-                                        </span>
+                                    <div class="flip-card-back sorcerer-stars rounded-[1.25rem] border border-white/20 p-4 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#eac980] to-[#a67c2e]">
+                                        <span class="relative z-10 text-[11px] sm:text-xs text-white leading-relaxed font-medium drop-shadow-md">Earned the highest learning milestone offered after completing 200+ hours of classes, professional development, and networking while working full-time at Walt Disney World.</span>
                                     </div>
                                 </div>
                             </div>
-                            <h4 class="font-bold text-[11px] sm:text-xs text-center uppercase tracking-wider text-[#06b6d4]">Tech Behind the Dreams</h4>
-                            <p class="text-[#06b6d4] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
-                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
-                                Exclusive Event
-                            </p>
-                        </div>
-
-                        <!-- Card 2: Ducktorate -->
-                        <div class="flex flex-col items-center">
-                            <div class="flip-card w-40 h-40 sm:w-44 sm:h-44 mb-3 cursor-pointer">
-                                <div class="flip-card-inner shadow-xl rounded-[1.25rem]">
-                                    <div class="flip-card-front bg-[#0489D7] rounded-[1.25rem] border border-white/10 p-4 flex items-center justify-center transition-colors">
-                                        <img src="extra/duck.png" loading="lazy" alt="Ducktorate" class="w-full h-full object-contain drop-shadow-lg">
-                                    </div>
-                                    <div class="flip-card-back rounded-[1.25rem] border border-white/20 p-4 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#0489D7] to-[#025b91]">
-                                        <span class="text-[11px] sm:text-xs text-white leading-relaxed font-medium drop-shadow-md">Earned after completing 50+ hours of classes, professional development, and networking while working full-time and keeping up with school.</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <h4 class="font-bold text-[11px] sm:text-xs text-center uppercase tracking-wider text-[#0489D7]">DUCKTORATE</h4>
-                            <p class="text-[#0489D7] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
+                            <h4 class="font-bold text-[11px] sm:text-xs text-center uppercase tracking-wider text-[#eac980]">SORCERER'S LIST</h4>
+                            <p class="text-[#eac980] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                                50 Learning Hours
+                                200 Learning Hours
                             </p>
                         </div>
 
-                        <!-- Card 3: Goofy Graduate -->
+                        <!-- Card 2: Goofy Graduate -->
                         <div class="flex flex-col items-center">
                             <div class="flip-card w-40 h-40 sm:w-44 sm:h-44 mb-3 cursor-pointer">
                                 <div class="flip-card-inner shadow-xl rounded-[1.25rem]">
@@ -265,6 +244,25 @@
                             <p class="text-[#ff9a2b] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                                 100 Learning Hours
+                            </p>
+                        </div>
+
+                        <!-- Card 3: Ducktorate -->
+                        <div class="flex flex-col items-center">
+                            <div class="flip-card w-40 h-40 sm:w-44 sm:h-44 mb-3 cursor-pointer">
+                                <div class="flip-card-inner shadow-xl rounded-[1.25rem]">
+                                    <div class="flip-card-front bg-[#0489D7] rounded-[1.25rem] border border-white/10 p-4 flex items-center justify-center transition-colors">
+                                        <img src="extra/duck.png" loading="lazy" alt="Ducktorate" class="w-full h-full object-contain drop-shadow-lg">
+                                    </div>
+                                    <div class="flip-card-back rounded-[1.25rem] border border-white/20 p-4 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#0489D7] to-[#025b91]">
+                                        <span class="text-[11px] sm:text-xs text-white leading-relaxed font-medium drop-shadow-md">Earned after completing 50+ hours of classes, professional development, and networking while working full-time and keeping up with school.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <h4 class="font-bold text-[11px] sm:text-xs text-center uppercase tracking-wider text-[#0489D7]">DUCKTORATE</h4>
+                            <p class="text-[#0489D7] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
+                                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                50 Learning Hours
                             </p>
                         </div>
 
@@ -325,67 +323,52 @@
                             </p>
                         </div>
 
-                        <!-- Card 6: Disney VoluntEARS -->
+                        <!-- Card 6: Tech Behind the Dreams -->
                         <div class="flex flex-col items-center">
                             <div class="flip-card w-40 h-40 sm:w-44 sm:h-44 mb-3 cursor-pointer">
                                 <div class="flip-card-inner shadow-xl rounded-[1.25rem]">
-                                    <div class="flip-card-front bg-[#1AC58B] rounded-[1.25rem] border border-white/10 p-4 flex items-center justify-center transition-colors">
-                                        <img src="extra/voluntear.png" loading="lazy" alt="Disney VoluntEARS" class="w-full h-full object-contain drop-shadow-lg">
+                                    <div class="flip-card-front bg-[#06b6d4] rounded-[1.25rem] border border-white/10 p-4 flex items-center justify-center transition-colors">
+                                        <img src="extra/tbd.png" loading="lazy" alt="Tech Behind the Dreams" class="w-full h-full object-contain drop-shadow-lg">
                                     </div>
-                                    <div class="flip-card-back rounded-[1.25rem] border border-white/20 p-4 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#1AC58B] to-[#0f7a55]">
-                                        <span class="text-[11px] sm:text-xs text-white leading-relaxed font-medium drop-shadow-md">Dedicated my time to support local environmental initiatives and charities, giving back to the community.</span>
+                                    <div class="flip-card-back rounded-[1.25rem] border border-white/20 p-3 flex flex-col justify-center text-center bg-[#06b6d4] overflow-y-auto scrollbar-hide">
+                                        <span class="text-[10px] sm:text-[11px] text-white leading-snug font-medium drop-shadow-md px-1">
+                                            In Spring 2026, I was selected from 400+ applicants for this exclusive event with Walt Disney Imagineering and Disney Live Entertainment. Going behind the curtain to connect with show design and production professionals!
+                                        </span>
                                     </div>
                                 </div>
                             </div>
-                            <h4 class="font-bold text-[11px] sm:text-xs text-center uppercase tracking-wider text-[#16C98D]">DISNEY VOLUNTEAR</h4>
-                            <p class="text-[#16C98D] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
-                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
-                                Local Community
+                            <h4 class="font-bold text-[11px] sm:text-xs text-center uppercase tracking-wider text-[#06b6d4]">Tech Behind the Dreams</h4>
+                            <p class="text-[#06b6d4] text-[10px] sm:text-[11px] mt-1 text-center flex items-center gap-1 opacity-90">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+                                Exclusive Event
                             </p>
                         </div>
 
                     </div>
 
                     <!-- ==========================================
-                         MOBILE VIEW: HORIZONTAL RECTANGLE CARDS
+                         MOBILE VIEW: 6 HORIZONTAL RECTANGLE CARDS
                     =========================================== -->
                     <div class="flex flex-col gap-4 md:hidden w-full mt-4">
                         
-                        <!-- Mobile Card 1 -->
-                        <div class="flex flex-row bg-[#06b6d4]/10 backdrop-blur-md rounded-2xl border border-[#06b6d4]/40 p-3 shadow-lg w-full">
-                            <div class="w-24 h-24 shrink-0 bg-[#06b6d4] rounded-xl p-2.5 flex items-center justify-center self-start">
-                                <img src="extra/tbd.png" loading="lazy" alt="Tech Behind the Dreams" class="w-full h-full object-contain drop-shadow-md">
+                        <!-- Mobile Card 1: Sorcerer's List -->
+                        <div class="flex flex-row bg-[#eac980]/10 backdrop-blur-md rounded-2xl border border-[#eac980]/40 p-3 shadow-lg w-full">
+                            <div class="relative sorcerer-stars w-24 h-24 shrink-0 bg-[#eac980] rounded-xl p-2.5 flex items-center justify-center self-start">
+                                <img src="extra/sorc.png" loading="lazy" alt="Sorcerer's List" class="relative z-10 w-full h-full object-contain">
                             </div>
                             <div class="ml-4 flex flex-col text-left">
-                                <h4 class="font-bold text-sm text-[#06b6d4] leading-tight uppercase tracking-wide">Tech Behind the Dreams</h4>
-                                <p class="text-[#06b6d4] text-[10px] mt-0.5 flex items-center gap-1 font-medium">
-                                    <svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
-                                    Exclusive Event
-                                </p>
-                                <p class="text-xs text-white mt-2 leading-snug">
-                                    In Spring 2026, I was selected from 400+ applicants for this exclusive event with Walt Disney Imagineering and Disney Live Entertainment. Going behind the curtain to connect with show design and production professionals!
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Mobile Card 2 -->
-                        <div class="flex flex-row bg-[#0489D7]/10 backdrop-blur-md rounded-2xl border border-[#0489D7]/40 p-3 shadow-lg w-full">
-                            <div class="w-24 h-24 shrink-0 bg-[#0489D7] rounded-xl p-2.5 flex items-center justify-center self-start">
-                                <img src="extra/duck.png" loading="lazy" alt="Ducktorate" class="w-full h-full object-contain drop-shadow-md">
-                            </div>
-                            <div class="ml-4 flex flex-col text-left">
-                                <h4 class="font-bold text-sm text-[#0489D7] leading-tight uppercase tracking-wide">DUCKTORATE</h4>
-                                <p class="text-[#0489D7] text-[10px] mt-0.5 flex items-center gap-1 font-medium">
+                                <h4 class="font-bold text-sm text-[#eac980] leading-tight uppercase tracking-wide">SORCERER'S LIST</h4>
+                                <p class="text-[#eac980] text-[10px] mt-0.5 flex items-center gap-1 font-medium">
                                     <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                                    50 Learning Hours
+                                    200 Learning Hours
                                 </p>
                                 <p class="text-xs text-white mt-2 leading-snug">
-                                    Earned after completing 50+ hours of classes, professional development, and networking while working full-time and keeping up with school.
+                                    Earned the highest learning milestone offered after completing 200+ hours of classes, professional development, and networking while working full-time at Walt Disney World.
                                 </p>
                             </div>
                         </div>
 
-                        <!-- Mobile Card 3 -->
+                        <!-- Mobile Card 2: Goofy Graduate -->
                         <div class="flex flex-row bg-[#ff9a2b]/10 backdrop-blur-md rounded-2xl border border-[#ff9a2b]/40 p-3 shadow-lg w-full">
                             <div class="w-24 h-24 shrink-0 bg-[#ff9a2b] rounded-xl p-2.5 flex items-center justify-center self-start">
                                 <img src="extra/goof.png" loading="lazy" alt="Goofy Graduate" class="w-full h-full object-contain drop-shadow-md">
@@ -402,7 +385,24 @@
                             </div>
                         </div>
 
-                        <!-- Mobile Card 4 -->
+                        <!-- Mobile Card 3: Ducktorate -->
+                        <div class="flex flex-row bg-[#0489D7]/10 backdrop-blur-md rounded-2xl border border-[#0489D7]/40 p-3 shadow-lg w-full">
+                            <div class="w-24 h-24 shrink-0 bg-[#0489D7] rounded-xl p-2.5 flex items-center justify-center self-start">
+                                <img src="extra/duck.png" loading="lazy" alt="Ducktorate" class="w-full h-full object-contain drop-shadow-md">
+                            </div>
+                            <div class="ml-4 flex flex-col text-left">
+                                <h4 class="font-bold text-sm text-[#0489D7] leading-tight uppercase tracking-wide">DUCKTORATE</h4>
+                                <p class="text-[#0489D7] text-[10px] mt-0.5 flex items-center gap-1 font-medium">
+                                    <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    50 Learning Hours
+                                </p>
+                                <p class="text-xs text-white mt-2 leading-snug">
+                                    Earned after completing 50+ hours of classes, professional development, and networking while working full-time and keeping up with school.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mobile Card 4: Mouseter's -->
                         <div class="flex flex-row bg-[#df2826]/10 backdrop-blur-md rounded-2xl border border-[#df2826]/40 p-3 shadow-lg w-full">
                             <div class="w-24 h-24 shrink-0 bg-[#D42539] rounded-xl p-2.5 flex items-center justify-center self-start">
                                 <img src="extra/mouse.png" loading="lazy" alt="Mouseter's Degree" class="w-full h-full object-contain drop-shadow-md">
@@ -425,7 +425,7 @@
                             </div>
                         </div>
 
-                        <!-- Mobile Card 5 -->
+                        <!-- Mobile Card 5: Daisy Degree -->
                         <div class="flex flex-row bg-[#a59cd4]/10 backdrop-blur-md rounded-2xl border border-[#a59cd4]/40 p-3 shadow-lg w-full">
                             <div class="w-24 h-24 shrink-0 bg-[#9899D0] rounded-xl p-2.5 flex items-center justify-center self-start">
                                 <img src="extra/dais.png" loading="lazy" alt="Daisy Degree" class="w-full h-full object-contain drop-shadow-md">
@@ -451,39 +451,100 @@
                             </div>
                         </div>
 
-                        <!-- Mobile Card 6 -->
-                        <div class="flex flex-row bg-[#16C98D]/10 backdrop-blur-md rounded-2xl border border-[#16C98D]/40 p-3 shadow-lg w-full">
-                            <div class="w-24 h-24 shrink-0 bg-[#1AC58B] rounded-xl p-2.5 flex items-center justify-center self-start">
-                                <img src="extra/voluntear.png" loading="lazy" alt="Disney VoluntEARS" class="w-full h-full object-contain drop-shadow-md">
+                        <!-- Mobile Card 6: Tech Behind the Dreams -->
+                        <div class="flex flex-row bg-[#06b6d4]/10 backdrop-blur-md rounded-2xl border border-[#06b6d4]/40 p-3 shadow-lg w-full">
+                            <div class="w-24 h-24 shrink-0 bg-[#06b6d4] rounded-xl p-2.5 flex items-center justify-center self-start">
+                                <img src="extra/tbd.png" loading="lazy" alt="Tech Behind the Dreams" class="w-full h-full object-contain drop-shadow-md">
                             </div>
                             <div class="ml-4 flex flex-col text-left">
-                                <h4 class="font-bold text-sm text-[#16C98D] leading-tight uppercase tracking-wide">DISNEY VOLUNTEAR</h4>
-                                <p class="text-[#16C98D] text-[10px] mt-0.5 flex items-center gap-1 font-medium">
-                                    <svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
-                                    Local Community
+                                <h4 class="font-bold text-sm text-[#06b6d4] leading-tight uppercase tracking-wide">Tech Behind the Dreams</h4>
+                                <p class="text-[#06b6d4] text-[10px] mt-0.5 flex items-center gap-1 font-medium">
+                                    <svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+                                    Exclusive Event
                                 </p>
                                 <p class="text-xs text-white mt-2 leading-snug">
-                                    Dedicated my time to support local environmental initiatives and charities, giving back to the community.
+                                    In Spring 2026, I was selected from 400+ applicants for this exclusive event with Walt Disney Imagineering and Disney Live Entertainment. Going behind the curtain to connect with show design and production professionals!
                                 </p>
                             </div>
                         </div>
 
                     </div>
-					</div>
+                </div>
+            </div>
 
-					</section>
+        </section>
 
+<!-- Block 4: Disney VoluntEARS -->
+        <section class="relative w-full py-24 md:py-32 bg-gradient-to-b from-transparent via-[#041f15] to-[#083826]">
+            <div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-14">
+                    <a href="https://impact.disney.com/social-impact/volunteering/" target="_blank" rel="noopener noreferrer" class="w-48 sm:w-56 md:w-64 shrink-0 transition-transform duration-300 hover:scale-105">
+                        <img src="extra/voluntear.png" loading="lazy" alt="Disney VoluntEARS" class="w-full h-auto object-contain drop-shadow-xl">
+                    </a>
+                    <div class="text-center md:text-left">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#16C98D] bg-[#16C98D]/10 px-3 py-1 rounded-full border border-[#16C98D]/30 mb-4">
+                            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                            Community Impact
+                        </span>
+                        <h2 class="text-4xl md:text-6xl font-bold text-white mb-4">
+                            <a href="https://impact.disney.com/social-impact/volunteering/" target="_blank" rel="noopener noreferrer" class="hover:opacity-90 transition-opacity">
+                                Disney <span class="text-[#16C98D] hover:underline">VoluntEARS</span>
+                            </a>
+                        </h2>
+                        <p class="text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed max-w-3xl">
+                            Beyond my regular shifts and learning classes, I dedicate time with <a href="https://impact.disney.com/social-impact/volunteering/" target="_blank" rel="noopener noreferrer" class="text-[#16C98D] font-semibold hover:underline">Disney VoluntEARS</a> to support local charities, arts education, and community events throughout Central Florida.
+                        </p>
+                    </div>
+                </div>
+				
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Event 1 -->
+                    <div class="group bg-black/40 backdrop-blur-md rounded-2xl border border-white/10 hover:border-[#16C98D]/60 overflow-hidden transition-all duration-300 flex flex-col shadow-2xl hover:-translate-y-1">
+                        <div class="w-full h-56 overflow-hidden bg-black/60">
+                            <img src="extra/volunt 2.jpg" loading="lazy" alt="Disney Musicals in Schools" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-xl font-bold text-[#16C98D] mb-2">Disney Musicals in Schools</h3>
+                            <p class="text-sm md:text-base text-gray-300 leading-relaxed">Cheered on local elementary school kids as they performed their musicals at the Dr. Phillips Center for the Student Share Celebration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="group bg-black/40 backdrop-blur-md rounded-2xl border border-white/10 hover:border-[#16C98D]/60 overflow-hidden transition-all duration-300 flex flex-col shadow-2xl hover:-translate-y-1">
+                        <div class="w-full h-56 overflow-hidden bg-black/60">
+                            <img src="extra/volunt 3.jpg" loading="lazy" alt="Come Out With Pride Orlando 2026" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-xl font-bold text-[#16C98D] mb-2">Come Out With Pride Orlando 2026</h3>
+                            <p class="text-sm md:text-base text-gray-300 leading-relaxed">Walked in the Come Out With Pride Orlando Parade to celebrate love, inclusivity, and the LGBTQ+ community.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="group bg-black/40 backdrop-blur-md rounded-2xl border border-white/10 hover:border-[#16C98D]/60 overflow-hidden transition-all duration-300 flex flex-col shadow-2xl hover:-translate-y-1">
+                        <div class="w-full h-56 overflow-hidden bg-black/60">
+                            <img src="extra/volunt 4.jpg" loading="lazy" alt="Operation Uplift" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-xl font-bold text-[#16C98D] mb-2">Operation Uplift</h3>
+                            <p class="text-sm md:text-base text-gray-300 leading-relaxed">Participated in "Operation Uplift" by writing personalized postcards of appreciation for active military members and veterans.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+		
     </main>
 
-    <footer class="bg-transparent py-12 mt-auto relative z-10 border-t border-white/5">
+    <footer class="bg-[#083826] py-12 mt-auto relative z-10 border-t border-white/10">
         <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="flex items-center space-x-6 text-sm font-medium">
-                <a href="index.html" class="text-gray-400 hover:text-[#c084fc] transition-colors">Home</a>
-                <a href="about.html" class="text-gray-400 hover:text-[#c084fc] transition-colors">About</a>
-                <a href="portfolio.html" class="text-gray-400 hover:text-[#c084fc] transition-colors font-medium">Portfolio</a>
-                <a href="contact.html" class="text-gray-400 hover:text-[#c084fc] transition-colors">Contact</a>
+                <a href="index.html" class="text-gray-300 hover:text-[#16C98D] transition-colors">Home</a>
+                <a href="about.html" class="text-gray-300 hover:text-[#16C98D] transition-colors">About</a>
+                <a href="portfolio.html" class="text-gray-300 hover:text-[#16C98D] transition-colors font-medium">Portfolio</a>
+                <a href="contact.html" class="text-gray-300 hover:text-[#16C98D] transition-colors">Contact</a>
             </div>
-            <p class="text-gray-500 text-sm">&copy; 2026 Jakub. All Rights Reserved.</p>
+            <p class="text-gray-400 text-sm">© 2026 Jakub. All Rights Reserved.</p>
         </div>
     </footer>
 

@@ -1280,4 +1280,109 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+// 1. Pause/Play Background Videos Based on Visibility
+    const bgVideos = document.querySelectorAll('video[autoplay]');
+    if (bgVideos.length > 0 && 'IntersectionObserver' in window) {
+        const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                const video = entry.target;
+                if (entry.isIntersecting && !document.hidden) {
+                    video.play().catch(() => {});
+                } else {
+                    video.pause();
+                }
+            });
+        }, { threshold: 0.1 });
+
+        bgVideos.forEach(video => videoObserver.observe(video));
+
+        document.addEventListener('visibilitychange', () => {
+            bgVideos.forEach(video => {
+                if (document.hidden) {
+                    video.pause();
+                } else {
+                    const rect = video.getBoundingClientRect();
+                    const inView = rect.bottom > 0 && rect.top < window.innerHeight;
+                    if (inView) video.play().catch(() => {});
+                }
+            });
+        });
+    }
+
+    // 2. Random Shimmering Stars for Sorcerer's List Tile (Only When On-Screen)
+    const starContainers = document.querySelectorAll('.sorcerer-stars');
+    if (starContainers.length > 0) {
+        const spawnStar = (container) => {
+            const star = document.createElement('span');
+            star.className = 'shimmer-star';
+
+            const size = Math.floor(Math.random() * 12) + 8;
+            const duration = (Math.random() * 1.4 + 1.4).toFixed(2);
+
+            star.style.width = `${size}px`;
+            star.style.height = `${size}px`;
+            star.style.top = `${Math.random() * 84 + 4}%`;
+            star.style.left = `${Math.random() * 84 + 4}%`;
+            star.style.setProperty('--duration', `${duration}s`);
+
+            star.innerHTML = `<svg viewBox="0 0 24 24" fill="white" class="w-full h-full"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>`;
+
+            container.appendChild(star);
+            setTimeout(() => star.remove(), parseFloat(duration) * 1000);
+        };
+
+        const containerStates = new Map();
+
+        const startStars = (container) => {
+            const state = containerStates.get(container);
+            if (!state || state.running || document.hidden) return;
+            state.running = true;
+
+            const loop = () => {
+                if (!state.running || document.hidden) return;
+                spawnStar(container);
+                state.timer = setTimeout(loop, Math.random() * 550 + 250);
+            };
+            state.timer = setTimeout(loop, Math.random() * 400 + 150);
+        };
+
+        const stopStars = (container) => {
+            const state = containerStates.get(container);
+            if (!state) return;
+            state.running = false;
+            clearTimeout(state.timer);
+            state.timer = null;
+        };
+
+        const starObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                const state = containerStates.get(entry.target);
+                if (!state) return;
+                state.visible = entry.isIntersecting;
+
+                if (entry.isIntersecting) {
+                    startStars(entry.target);
+                } else {
+                    stopStars(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        starContainers.forEach(container => {
+            containerStates.set(container, { visible: false, running: false, timer: null });
+            starObserver.observe(container);
+        });
+
+document.addEventListener('visibilitychange', () => {
+            starContainers.forEach(container => {
+                const state = containerStates.get(container);
+                if (document.hidden) {
+                    stopStars(container);
+                } else if (state && state.visible) {
+                    startStars(container);
+                }
+            });
+        });
+    }
 });
